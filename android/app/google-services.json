@@ -1,0 +1,29 @@
+{
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:915607545089:android:9af204cf23f8caee5fa700",
+        "android_client_info": {
+          "package_name": "build.gradle.kts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFxmOQf2ghHQcJDSnhfpd7Vs9N2_kqViw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1",
+  "project_info": {
+    "project_number": "915607545089",
+    "project_id": "predictcult-2c749",
+    "storage_bucket": "predictcult-2c749.firebasestorage.app"
+  }
+}
